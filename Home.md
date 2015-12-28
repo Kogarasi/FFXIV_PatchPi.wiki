@@ -35,9 +35,9 @@
 
 ### 技術的な面について
 
-Language: Ruby
-Gem: Middlemn/Middleman-Deploy/Haml
-CSS Framework: Materialize CSS
+* Language: Ruby
+* Gem: Middlemn/Middleman-Deploy/Haml
+* CSS Framework: Materialize CSS
 
 基本はこいつらで頑張ります。
 追加とかについても歓迎なんで！
