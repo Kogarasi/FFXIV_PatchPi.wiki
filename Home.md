@@ -31,3 +31,13 @@
 
 ここもフォーラムからもってくるなり適当に笑いネタをぶっ込む所だと思います。
 面白ければなんでもありなのでガンガン行きましょう
+
+
+### 技術的な面について
+
+Language: Ruby
+Gem: Middlemn/Middleman-Deploy/Haml
+CSS Framework: Materialize CSS
+
+基本はこいつらで頑張ります。
+追加とかについても歓迎なんで！
